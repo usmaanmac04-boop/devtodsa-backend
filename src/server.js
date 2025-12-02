@@ -33,7 +33,7 @@ app.get('/', (req, res) => {
 // Routes
 app.use('/api/problems', require('./routes/problemRoutes'));
 // app.use('/api/users', require('./routes/userRoutes'));
-// app.use('/api/submissions', require('./routes/submissionRoutes'));
+app.use('/api/submissions', require('./routes/submissionRoutes'));
 
 // Error handling middleware
 app.use((err, req, res, next) => {
